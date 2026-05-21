@@ -1,0 +1,8 @@
+.env
+__pycache__/
+video_temp.mp4
+.env
+__pycache__/
+video_temp.mp4
+*.pyc
+.streamlit/secrets.toml
